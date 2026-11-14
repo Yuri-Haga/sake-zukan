@@ -25,6 +25,19 @@
       "hours": "火〜木 17:00–23:00／金・土・祝・祝前日 17:00–23:30／定休 月・日",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%83%88%E3%81%AE%E7%A5%9E%20%E5%BA%9C%E4%B8%AD%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%B8%AD%E5%B8%82%E7%89%87%E7%94%BA2%E4%B8%81%E7%9B%AE21-16%20%E6%B1%A0%E7%94%B0%E3%83%93%E3%83%AB",
       "officialUrl": "https://totonokamihutyuu.owst.jp/"
+    },
+    {
+      "id": "yukariya-iwakuni",
+      "name": "岩国縁家",
+      "area": "岩国",
+      "reading": "いわくにゆかりや iwakuni yukariya いわくに",
+      "officialName": "岩国縁家（いわくにゆかりや）",
+      "address": "〒740-0018 山口県岩国市麻里布町2丁目3-26 サンワ第2ビルディング1階",
+      "access": "JR岩国駅 西口 徒歩2分",
+      "tel": "0827-29-0980",
+      "hours": "月〜土・祝・祝前日 16:00–23:00（L.O.22:30）／日 16:00–22:00（L.O.21:30）／定休 不定休",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E7%B8%81%E5%AE%B6+%E5%B1%B1%E5%8F%A3%E7%9C%8C%E5%B2%A9%E5%9B%BD%E5%B8%82%E9%BA%BB%E9%87%8C%E5%B8%83%E7%94%BA2-3-26+%E3%82%B5%E3%83%B3%E3%83%AF%E7%AC%AC2%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
+      "officialUrl": "https://www.iwakuni-yukariya.com/"
     }
   ],
   "bottles": [
@@ -297,6 +310,88 @@
       "accent": {
         "bg": "#1a2744",
         "ink": "#dce3f0"
+      }
+    },
+    {
+      "id": "kinsuzume-akiagari",
+      "no": 8,
+      "name": "金雀",
+      "product": "純米吟醸 秋上がり",
+      "photo": "photos/kinsuzume.jpg",
+      "photoAlt": "赤い和紙風のラベルに白い筆文字で金雀、紅葉と季節限定の文字",
+      "brewery": "堀江酒場",
+      "prefecture": "山口県",
+      "city": "岩国市錦町",
+      "grade": "純米吟醸（生詰）",
+      "rice": "不明",
+      "seimai": "不明",
+      "alcohol": "不明",
+      "nihonshudo": "不明",
+      "sando": "不明",
+      "shubo": "不明",
+      "taste": "正面ラベルに「春先に搾った新酒が夏を…豊醇な『秋上がり』」。2026年秋の入荷案内では、金雀らしい華やかでジューシーなフルーティー感と、ほんのりとしたガス感（微発泡感）を残しつつ、熟成による滑らかで芳醇な旨味が広がるとされる（Diningぜん）。",
+      "funFact": "堀江酒場は1764年（明和元年）創業、山口県岩国市錦町。県内最長の清流・錦川の水系と酒米山田錦で醸すとされる。秋上がりは春先に搾った新酒を夏越しさせ、秋に出す季節限定の生詰酒で、ひやおろしに近い出荷の仕方。公式オンラインの定番一覧には秋上がりの個別ページは見当たらない。",
+      "note": "赤い紅葉ラベルと左の「季節限定」、右の「春先に搾った新酒が夏を…豊醇な『秋上がり』」から、金雀 秋上がりと特定。純米吟醸・生詰は2026年秋の入荷案内による（正面ラベルの表記は「清酒」）。使用米・精米歩合・アルコール度数の2026年公式値は見当たらず不明（過去の小売・レビューでは山田錦、精米55%、15度とする記載あり、年度により16度とするレビューもあり）。",
+      "links": [
+        {
+          "label": "堀江酒場",
+          "href": "https://www.horiesakaba.com/"
+        },
+        {
+          "label": "2026年秋 入荷案内（Diningぜん）",
+          "href": "https://zen-tokuyama.com/archives/976"
+        }
+      ],
+      "drunkOn": "2026/09/20",
+      "drunkOnSort": "2026-09-20",
+      "venueId": "yukariya-iwakuni",
+      "rating": null,
+      "comment": "",
+      "reading": "きんすずめ kinsuzume あきあがり akiagari ほりえ",
+      "accent": {
+        "bg": "#9c2d22",
+        "ink": "#f6ead8"
+      }
+    },
+    {
+      "id": "ohmine-3grain-yamadanishiki",
+      "no": 9,
+      "name": "大嶺 Ohmine",
+      "product": "3粒 山田錦",
+      "photo": "photos/ohmine.jpg",
+      "photoAlt": "透明な瓶に白い3粒の米のモチーフ、横にOhmine 3grain Yaの文字",
+      "brewery": "大嶺酒造",
+      "prefecture": "山口県",
+      "city": "美祢市",
+      "grade": "純米原酒（特定名称なし・蔵元）",
+      "rice": "山田錦100%",
+      "seimai": "非公開（蔵元。3粒は精米歩合50%以上の分類）",
+      "alcohol": "14.5%",
+      "nihonshudo": "非公表（蔵元）",
+      "sando": "非公表（蔵元）",
+      "shubo": "不明（酵母も非公表・蔵元）",
+      "taste": "公式（定番・3粒 山田錦）：マスカットのような甘酸っぱさの中に、優しい山田錦の風味が感じられるジューシーな味わい。秋吉台の草原を思わせる穏やかでグリーンな香り。ひと口目にマスカットやパイナップルを思わせる果実味と、ミネラル由来の奥深い味わいが幾重にも浮かび上がり、ココナッツのような甘さと抹茶を思わせるビターな渋みでアフターテイストを締めくくる。",
+      "funFact": "1822年創業のち休業し、2010年に美祢市出身の秋山剛志氏が復活させた。加水しない純米原酒のみを扱う。特定名称は使わず、精米の目安を1粒（29%以下）、2粒（30–49%）、3粒（50%以上）で示す。3粒 山田錦は通年醸造の定番。",
+      "note": "瓶の白い3粒モチーフと、正面から見て裏向きに読める「Ohmine / 3grain / Ya…」から、Ohmine 3grain 山田錦（Yamadanishiki）と特定。火入れの定番か、季節の「3粒 山田錦 無濾過生原酒」かは正面からは判断できず。スペックは公式ストアの定番「3粒 山田錦」（通年醸造、フレッシュにお届け、アルコール14.5%、精米歩合・酵母・日本酒度・酸度は非公開）に依る。",
+      "links": [
+        {
+          "label": "大嶺酒造 公式ストア 3粒 山田錦",
+          "href": "https://store.ohmine.jp/products/137165036"
+        },
+        {
+          "label": "大嶺酒造",
+          "href": "https://www.ohmine.jp/"
+        }
+      ],
+      "drunkOn": "2026/09/20",
+      "drunkOnSort": "2026-09-20",
+      "venueId": "yukariya-iwakuni",
+      "rating": null,
+      "comment": "",
+      "reading": "おおみね ohmine さんつぶ 3grain やまだにしき yamadanishiki みね",
+      "accent": {
+        "bg": "#f3eee4",
+        "ink": "#3d3a34"
       }
     }
   ]
