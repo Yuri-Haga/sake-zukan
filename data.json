@@ -38,6 +38,19 @@
       "hours": "月〜土・祝・祝前日 16:00–23:00（L.O.22:30）／日 16:00–22:00（L.O.21:30）／定休 不定休",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E7%B8%81%E5%AE%B6+%E5%B1%B1%E5%8F%A3%E7%9C%8C%E5%B2%A9%E5%9B%BD%E5%B8%82%E9%BA%BB%E9%87%8C%E5%B8%83%E7%94%BA2-3-26+%E3%82%B5%E3%83%B3%E3%83%AF%E7%AC%AC2%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0",
       "officialUrl": "https://www.iwakuni-yukariya.com/"
+    },
+    {
+      "id": "hanzo-tamacenter",
+      "name": "半蔵",
+      "area": "多摩センター",
+      "reading": "はんぞう hanzo たまセンター tamacenter",
+      "officialName": "半蔵 多摩センター店（HANZO）",
+      "address": "〒206-0033 東京都多摩市落合1-9-6 山の手ビル1F",
+      "access": "京王・小田急多摩センター駅 徒歩1〜2分（店舗サイトは徒歩2分、食べログは徒歩1分）",
+      "tel": "042-400-7629",
+      "hours": "毎日 16:00–24:00（店舗サイト）／L.O.料理23:00・ドリンク23:30（食べログ）／定休なし",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%8A%E8%94%B5+%E5%A4%9A%E6%91%A9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A4%9A%E6%91%A9%E5%B8%82%E8%90%BD%E5%90%881-9-6+%E5%B1%B1%E3%81%AE%E6%89%8B%E3%83%93%E3%83%AB",
+      "officialUrl": "https://gdax916.gorp.jp/"
     }
   ],
   "bottles": [
@@ -392,6 +405,47 @@
       "accent": {
         "bg": "#f3eee4",
         "ink": "#3d3a34"
+      }
+    },
+    {
+      "id": "densyogiku-yamadanishiki50",
+      "no": 10,
+      "name": "電照菊",
+      "product": "純米大吟醸／山田錦50 無濾過生原酒",
+      "photo": "photos/densyogiku.jpg",
+      "photoAlt": "暗い瓶に、夜の光のような金色の丸い光と電照菊 Densyo Gikuの文字",
+      "brewery": "寒菊銘醸",
+      "prefecture": "千葉県",
+      "city": "山武市",
+      "grade": "純米大吟醸（無濾過生原酒）",
+      "rice": "兵庫県産山田錦100%",
+      "seimai": "50%",
+      "alcohol": "15%",
+      "nihonshudo": "不明",
+      "sando": "不明",
+      "shubo": "不明",
+      "taste": "裏ラベル（蔵元）には香味の詳細はなく、「皆様の秋の夜長を、『電照菊』の光のように眩く照らせる存在になりたい、そんな想いを込めました。冷え始める秋口の夜に、心まで温まるようなひと時をお届けできれば幸いです」と記される。発酵由来の炭酸ガスが含まれる旨と、開栓時に栓が飛ぶ恐れがある旨も裏ラベルに記載。小売の商品説明では完熟果実を思わせる香りやパイナップルのようなジューシーさ、ガス感と切れの良い後味とするものがあるが、蔵元公式のテイスティングコメントとしては未確認。",
+      "funFact": "寒菊銘醸（合資会社）は明治16年（1883年）創業、千葉県山武市松尾町武野里11（公式会社概要）。電照菊は、年に一度だけ醸す無濾過原酒の超限定Occasionalシリーズのひとつ（公式Occasionalページ、裏ラベル）。裏ラベルによれば、電照菊とは夏から秋に咲く菊を出荷時期調整のため電照栽培した「秋菊」のこと。",
+      "note": "正面ラベルは電照菊 / Densyo Giku。裏ラベルで〔純米大吟醸／山田錦50〕無濾過生原酒、兵庫県産山田錦100%、精米歩合50%、アルコール15度、720ml、製造年月2026.10、要冷蔵を確認。公式Occasionalページにも電照菊の掲載あり。日本酒度・酸度・酵母は裏ラベルにも公式ページにもなく、小売間で数値の記載が割れるため不明（例：日本酒度−5または−6、酸度1.4または1.5、酵母M310とする店あり。一部は昨年度値と注記）。サイトは裏面写真の併記に未対応のため、裏ラベルは特定と記載確認にのみ使用。",
+      "links": [
+        {
+          "label": "寒菊銘醸 Occasionalシリーズ",
+          "href": "https://kankiku.com/japanese/product/occasional"
+        },
+        {
+          "label": "寒菊銘醸 会社概要",
+          "href": "https://kankiku.com/japanese/company"
+        }
+      ],
+      "drunkOn": "2026/11/14",
+      "drunkOnSort": "2026-11-14",
+      "venueId": "hanzo-tamacenter",
+      "rating": null,
+      "comment": "",
+      "reading": "でんしょうぎく densyogiku densyo giku densho かんきく kankiku やまだにしき yamadanishiki occasional",
+      "accent": {
+        "bg": "#1c1410",
+        "ink": "#f0d49a"
       }
     }
   ]
