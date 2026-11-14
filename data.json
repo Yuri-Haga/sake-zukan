@@ -1,0 +1,303 @@
+{
+  "venues": [
+    {
+      "id": "wappoi-hashimoto",
+      "name": "ワッポイ",
+      "area": "橋本",
+      "reading": "わっぽい はしもと",
+      "officialName": "わっぽい Wappoi 橋本",
+      "address": "〒252-0143 神奈川県相模原市緑区橋本3-14-13 HK第4ビル",
+      "access": "JR橋本駅 北口 徒歩3分／京王線 橋本駅 北口 徒歩5分",
+      "tel": "042-774-7812",
+      "hours": "月〜木・祝 17:00–23:00／金・土・祝前日 17:00–24:00／日 12:00–21:00",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AF%E3%83%83%E3%83%9D%E3%82%A4+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%E7%B7%91%E5%8C%BA%E6%A9%8B%E6%9C%AC3-14-13+HK%E7%AC%AC4%E3%83%93%E3%83%AB",
+      "officialUrl": "https://wappoi-hashimoto.owst.jp/"
+    },
+    {
+      "id": "totonokami-fuchu",
+      "name": "魚トの神",
+      "area": "府中",
+      "reading": "ととのかみ totonokami ふちゅう ぶばいがわら",
+      "officialName": "魚トの神 府中本店（ととのかみ）",
+      "address": "〒183-0021 東京都府中市片町2丁目21-16 池田ビル2階",
+      "access": "京王線・JR南武線 分倍河原駅 徒歩すぐ（公式：徒歩15秒）",
+      "tel": "042-306-7125",
+      "hours": "火〜木 17:00–23:00／金・土・祝・祝前日 17:00–23:30／定休 月・日",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%83%88%E3%81%AE%E7%A5%9E%20%E5%BA%9C%E4%B8%AD%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%B8%AD%E5%B8%82%E7%89%87%E7%94%BA2%E4%B8%81%E7%9B%AE21-16%20%E6%B1%A0%E7%94%B0%E3%83%93%E3%83%AB",
+      "officialUrl": "https://totonokamihutyuu.owst.jp/"
+    }
+  ],
+  "bottles": [
+    {
+      "id": "isojiman-aiyama-nakadori",
+      "no": 1,
+      "name": "磯自慢",
+      "product": "純米大吟醸 愛山中取り",
+      "photo": "photos/isojiman.jpg",
+      "photoAlt": "濃紺のボトルに星空のような黒いラベル、白い筆文字で磯自慢",
+      "brewery": "磯自慢酒造",
+      "prefecture": "静岡県",
+      "city": "焼津市",
+      "grade": "純米大吟醸",
+      "rice": "兵庫県特A地区吉川 特等 愛山100%",
+      "seimai": "40%",
+      "alcohol": "16〜17%",
+      "nihonshudo": "+3（小売）",
+      "sando": "1.2〜1.3（小売）",
+      "shubo": "不明",
+      "taste": "重厚な味わいと香りに、中取りならではの洗練されたキレと爽やかなフレーバー（蔵元）。毎年10月初旬頃の限定品。",
+      "funFact": "愛山は栽培が難しく「幻の酒米」とも。山田錦が主役の磯自慢で、年に一度だけ出る愛山の中取り。創業は1830年。",
+      "note": "ラベルの「愛山」「純米大吟醸」と濃紺ボトルから、公式の愛山中取りと判断。",
+      "links": [
+        {
+          "label": "磯自慢酒造",
+          "href": "https://www.isojiman-sake.jp/speclist"
+        }
+      ],
+      "drunkOn": "2026/10/28",
+      "drunkOnSort": "2026-10-28",
+      "venueId": "wappoi-hashimoto",
+      "rating": null,
+      "comment": "なんか見たことない感じだった",
+      "reading": "いそじまん isojiman",
+      "accent": {
+        "bg": "#0b1630",
+        "ink": "#f3e6c4"
+      }
+    },
+    {
+      "id": "kazenomori-alpha1",
+      "no": 2,
+      "name": "風の森",
+      "product": "ALPHA1 次章への扉（菩提酛）",
+      "photo": "photos/kazenomori.jpg",
+      "photoAlt": "白いラベルに赤い線と枝の絵、菩提酛の吊りタグがついた風の森",
+      "brewery": "油長酒造",
+      "prefecture": "奈良県",
+      "city": "御所市",
+      "grade": "純米",
+      "rice": "奈良県産 秋津穂100%",
+      "seimai": "70%",
+      "alcohol": "13%（2026年出荷分。以前は14%）",
+      "nihonshudo": "不明（非公開）",
+      "sando": "不明（非公開）",
+      "shubo": "菩提酛（無濾過無加水生酒）",
+      "taste": "メロンやバナナのような爽やかで甘やかな香り。濃縮感のある甘みと酸味が重なり、低アルコールながら密度の高い、ふくよかな味わい（SAKE Street）。",
+      "funFact": "「日本酒の世界への扉になるように」と名付けられたALPHAシリーズの1番。2022年醸造以降ALPHAは全量菩提酛で、日本清酒発祥の地とされる菩提山正暦寺の古法を受け継ぐ。",
+      "note": "ラベルの「次章への扉」から、ALPHA1 次章への扉と特定。",
+      "links": [
+        {
+          "label": "油長酒造 風の森",
+          "href": "https://www.yucho-sake.jp/product/kazenomori/"
+        },
+        {
+          "label": "SAKE Street",
+          "href": "https://store.sakestreet.com/products/kazenomori-alpha-type1-2025by"
+        }
+      ],
+      "drunkOn": "2026/10/28",
+      "drunkOnSort": "2026-10-28",
+      "venueId": "wappoi-hashimoto",
+      "rating": null,
+      "comment": "",
+      "reading": "かぜのもり kazenomori alpha",
+      "accent": {
+        "bg": "#f4efe6",
+        "ink": "#c0172d"
+      }
+    },
+    {
+      "id": "zanso-horai-hiyaoroshi",
+      "no": 3,
+      "name": "残草蓬莱",
+      "product": "特別純米 ひやおろし",
+      "photo": "photos/zanso-horai.jpg",
+      "photoAlt": "青緑のラベルに白い筆文字で残草蓬莱、青い首タグ",
+      "brewery": "大矢孝酒造",
+      "prefecture": "神奈川県",
+      "city": "愛甲郡愛川町",
+      "grade": "特別純米",
+      "rice": "国産米",
+      "seimai": "60%",
+      "alcohol": "15%",
+      "nihonshudo": "+10（小売）",
+      "sando": "1.7（小売）",
+      "shubo": "速醸（小売）",
+      "taste": "穀物の香ばしさが穏やかに香り、透明感のあるみずみずしい口当たり。旨味がまっすぐ抜け、わずかな苦み。甘味・酸味は控えめな秋の食中酒（SAKE Street）。",
+      "funFact": "「残草」は蔵のある小字で屋号、「蓬莱」は仙人の住む山。2009年から全量純米。ひやおろしは夏を越して秋に出す季節酒。",
+      "note": "青緑ラベル＋青い首タグと時期から、季節限定のひやおろしと判断（通年品も精米60%・15度）。",
+      "links": [
+        {
+          "label": "大矢孝酒造",
+          "href": "https://oyatakashi-shuzo.com/"
+        }
+      ],
+      "drunkOn": "2026/10/28",
+      "drunkOnSort": "2026-10-28",
+      "venueId": "wappoi-hashimoto",
+      "rating": null,
+      "comment": "",
+      "reading": "ざんそうほうらい zansohorai",
+      "accent": {
+        "bg": "#0f5b5c",
+        "ink": "#e7f6f4"
+      }
+    },
+    {
+      "id": "kino-isenishiki-2024",
+      "no": 4,
+      "name": "KINO 帰農",
+      "product": "生酛純米 伊勢錦 2024",
+      "photo": "photos/kino.jpg",
+      "photoAlt": "白いラベルに赤いKINOの文字、灰色の月と田園の墨絵",
+      "brewery": "元坂酒造",
+      "prefecture": "三重県",
+      "city": "多気郡大台町",
+      "grade": "生酛純米",
+      "rice": "三重県産 伊勢錦100%（2024年産）",
+      "seimai": "65%",
+      "alcohol": "16%",
+      "nihonshudo": "+3（小売）",
+      "sando": "1.7（小売）",
+      "shubo": "生酛",
+      "taste": "熟成感のある香りに稲藁・ハーブ・木の香り。酸を基調に穏やかで膨らみがあり、余韻は奥行きがあって舌離れがよい（谷本屋）。",
+      "funFact": "「全ての産業は農に帰する」がコンセプト。伊勢錦は1840年代生まれの最古級の品種で、元坂酒造が1980年に保存種子から復活させた。",
+      "note": "貼紙の ISE-NISHIKI／Takigun, Mie／Rice Vintage 2024 から特定。",
+      "links": [
+        {
+          "label": "元坂酒造",
+          "href": "https://www.gensaka.com/"
+        }
+      ],
+      "drunkOn": "2026/10/28",
+      "drunkOnSort": "2026-10-28",
+      "venueId": "wappoi-hashimoto",
+      "rating": null,
+      "comment": "",
+      "reading": "きの kino きのう",
+      "accent": {
+        "bg": "#f3efe8",
+        "ink": "#b42318"
+      }
+    },
+    {
+      "id": "seiryo-zen-akifukashi",
+      "no": 5,
+      "name": "成龍 然",
+      "product": "あきふかし 特別純米原酒",
+      "photo": "photos/seiryo-zen.jpg",
+      "photoAlt": "白いフロスト瓶に山脈のような裂け目の白いラベル、大きな「然」とSEIRYO ZEN",
+      "brewery": "成龍酒造",
+      "prefecture": "愛媛県",
+      "city": "西条市",
+      "grade": "特別純米原酒（瓶火入れ）",
+      "rice": "愛媛県西条産 松山三井100%",
+      "seimai": "60%",
+      "alcohol": "15.5%",
+      "nihonshudo": "不明",
+      "sando": "不明",
+      "shubo": "不明（酵母は愛媛酵母 EK-1・蔵元）",
+      "taste": "晩秋の落ち着いた雰囲気をイメージした、まろやかで奥行きのある優しい旨味（裏ラベル・蔵元）。心地いい香りと、口に含んだ際に広がる優しい旨み。カドがとれた旨味に、適度に熟したリンゴやパイナップルのような果実の香り（蔵元・杜氏）。あるがままに楽しむ酒。",
+      "funFact": "「然」はあるがまま・そのままの意。四季おりおりシリーズの晩秋「あきふかし」、副題は穣／JO。原料は愛媛県西条市産。石鎚山系の伏流水で仕込み、ラベルは蔵から見える石鎚山。瓶火入れの原酒。R7BY、製造年月2026年9月。通常よりアルコールを抑えて上槽した、軽やかで優しい酒（蔵元）。",
+      "note": "裏ラベルの「あきふかし／成龍然 特別純米原酒」、穣／JO、アルコール15.5度、瓶火入れ、R7BY、製造年月2026.9から特定。日本酒度・酸度は裏ラベル・公式ブログに記載なし（販売店は日本酒度-3または-4、酸度1.6または1.7）。",
+      "links": [
+        {
+          "label": "成龍酒造",
+          "href": "https://www.seiryosyuzo.com/brands/seiryozen"
+        },
+        {
+          "label": "2026年9月 あきふかし",
+          "href": "https://www.seiryosyuzo.com/blog/1231"
+        }
+      ],
+      "drunkOn": "2026/10/02",
+      "drunkOnSort": "2026-10-02",
+      "venueId": "totonokami-fuchu",
+      "rating": null,
+      "comment": "",
+      "reading": "せいりょうぜん seiryozen seiryo zen あきふかし akifukashi じょう jo さいじょう",
+      "accent": {
+        "bg": "#f3efe6",
+        "ink": "#2c2a26"
+      }
+    },
+    {
+      "id": "mutsu-hassen-orange-hiyaoroshi",
+      "no": 6,
+      "name": "陸奥八仙",
+      "product": "オレンジラベル 純米吟醸 ひやおろし",
+      "photo": "photos/mutsu-hassen.jpg",
+      "photoAlt": "白いラベルに橙色の大きな八仙と陸奥、首に橙色のひやおろしシール",
+      "brewery": "八戸酒造",
+      "prefecture": "青森県",
+      "city": "八戸市",
+      "grade": "純米吟醸",
+      "rice": "青森県産米100%（麹米 華吹雪、掛米 まっしぐら）",
+      "seimai": "55%",
+      "alcohol": "16%",
+      "nihonshudo": "-2（参考値・蔵元）",
+      "sando": "1.7（参考値・蔵元）",
+      "shubo": "不明（酵母はまほろば華）",
+      "taste": "香りは穏やかで、キレイな酸とほんのりお米の旨味。キリッとシャープ。8月の緑ラベルよりキレイな酸味や旨味。冷やでもぬる燗でも（蔵元）。",
+      "funFact": "ひやおろしは一度火入れして夏のあいだ貯蔵し、秋に出す酒。オレンジラベルは秋の純米吟醸、緑ラベルは8月の特別純米ひやおろし。",
+      "note": "橙色の八仙字と首のひやおろしシールから、オレンジラベル 純米吟醸 ひやおろしと特定（緑ラベルの特別純米ひやおろしとは別）。スペックは2026年9月1日の蔵元発表。",
+      "links": [
+        {
+          "label": "八戸酒造",
+          "href": "https://mutsu8000.com/product/オレンジラベル-純米吟醸-ひやおろし/"
+        },
+        {
+          "label": "2026年9月発売案内",
+          "href": "https://mutsu8000.com/topics/9月発売商品のお知らせ-2/"
+        }
+      ],
+      "drunkOn": "2026/10/02",
+      "drunkOnSort": "2026-10-02",
+      "venueId": "totonokami-fuchu",
+      "rating": null,
+      "comment": "",
+      "reading": "むつはっせん mutsuhassen hassen ひやおろし はちのへ",
+      "accent": {
+        "bg": "#f7f2ea",
+        "ink": "#c44e12"
+      }
+    },
+    {
+      "id": "tsurugi-aiyama-chronicle-2026",
+      "no": 7,
+      "name": "剣愛山",
+      "product": "50 -Chronicle- 純米大吟醸 2026",
+      "photo": "photos/tsurugi-aiyama.jpg",
+      "photoAlt": "紺のラベルに幾何学的な円と剣愛山、首に2026のタグ",
+      "brewery": "寒菊銘醸",
+      "prefecture": "千葉県",
+      "city": "山武市",
+      "grade": "純米大吟醸（無濾過一度火入原酒）",
+      "rice": "徳島県産 剣愛山100%",
+      "seimai": "50%",
+      "alcohol": "15%",
+      "nihonshudo": "-5（小売）",
+      "sando": "1.5（小売）",
+      "shubo": "不明（酵母 M310・小売）",
+      "taste": "華やかながら上品な吟醸香、柔らかくとろみある口当たり、甘みありながら後口がきれい（販売店）。シャープさを活かしつつ、愛山特有のリッチな香りとふくらみ（販売店）。",
+      "funFact": "令和元年から徳島・剣山麓（美馬市・阿波市）で、兵庫県以外では初めて愛山の栽培に成功したのが「剣愛山」。吉野川水系。この酒で剣愛山のクロニクルを記すのがコンセプト。ラベルは徳島の藍色に剣山。寒菊の単体企画として唯一の一度火入れ。",
+      "note": "ラベルの「剣愛山 Tsurugi Aiyama -Chronicle-」と首の2026、紺色の幾何学円から、剣愛山50 -Chronicle- 2026と特定。正面に「50」の表記は確認できず（商品名の精米歩合）。公式サイトに個別ページは見当たらず、スペックは販売店による。アミノ酸度0.7とする販売店あり。製造年月は2026年9月。",
+      "links": [
+        {
+          "label": "寒菊銘醸",
+          "href": "https://kankiku.com/"
+        }
+      ],
+      "drunkOn": "2026/10/02",
+      "drunkOnSort": "2026-10-02",
+      "venueId": "totonokami-fuchu",
+      "rating": null,
+      "comment": "",
+      "reading": "つるぎあいやま tsurugaiyama tsurugi aiyama chronicle かんきく kankiku",
+      "accent": {
+        "bg": "#1a2744",
+        "ink": "#dce3f0"
+      }
+    }
+  ]
+}
