@@ -434,15 +434,18 @@
       const table = document.createElement("table");
       table.className = "specs";
       const tb = document.createElement("tbody");
-      for (const [label, value] of [
-        ["特定名称", b.grade],
-        ["使用米", b.rice],
-        ["精米歩合", b.seimai],
-        ["アルコール", b.alcohol],
-        ["日本酒度", b.nihonshudo],
-        ["酸度", b.sando],
-        ["酒母", b.shubo],
-      ]) tb.append(row(label, value));
+      const specRows = Array.isArray(b.specs) && b.specs.length > 0
+        ? b.specs
+        : [
+            ["特定名称", b.grade],
+            ["使用米", b.rice],
+            ["精米歩合", b.seimai],
+            ["アルコール", b.alcohol],
+            ["日本酒度", b.nihonshudo],
+            ["酸度", b.sando],
+            ["酒母", b.shubo],
+          ];
+      for (const [label, value] of specRows) tb.append(row(label, value));
       table.append(tb);
 
       sheet.append(handle, close, hero, table);
