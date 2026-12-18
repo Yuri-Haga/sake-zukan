@@ -610,6 +610,70 @@
         "bg": "#c9843a",
         "ink": "#fff4e6"
       }
+    },
+    {
+      "id": "tolloy-pinot-noir-2025",
+      "no": 14,
+      "name": "TOLLOY トロイ",
+      "product": "ピノ・ノワール 2025",
+      "photo": "photos/tolloy-pinot-noir.jpg",
+      "photoAlt": "クリーム色のラベルに男性の肖像画と TOLLOY、PINOT NOIR、VIGNETI DELLE DOLOMITI、2025 と書かれた赤ワイン",
+      "brewery": "Kellerei Salurn（Cantina di Salorno）",
+      "prefecture": "イタリア・",
+      "city": "トレンティーノ＝アルト・アディジェ州サロルノ",
+      "specs": [
+        [
+          "種別",
+          "赤ワイン"
+        ],
+        [
+          "タイプ",
+          "辛口（IGTの一般的なテックシートによる。2025年は未確認）"
+        ],
+        [
+          "ぶどう品種",
+          "ピノ・ノワール"
+        ],
+        [
+          "格付け／産地",
+          "Vigneti delle Dolomiti IGT／イタリア トレンティーノ＝アルト・アディジェ州"
+        ],
+        [
+          "ヴィンテージ",
+          "2025"
+        ],
+        [
+          "アルコール",
+          "不明"
+        ],
+        [
+          "内容量",
+          "750ml（小売の記載。瓶では未確認）"
+        ]
+      ],
+      "taste": "2025年の公式テイスティングコメントは確認できず、不明。参考として、米国輸入元 Prestige Wine Imports の「Pinot Noir | Vigneti delle Dolomiti IGT」テックシート（2024年11月作成、ヴィンテージ表記なし）には、色はガーネットレッド、香りは複雑で幽玄、個性的、味わいは辛口でほろ苦い後味、豊かで心地よいタンニン、チェリーや小さなベリーのニュアンス、とある。国内の飲食店メニュー（2023年）では、ラズベリーやチェリーの香りにほのかな樽香、甘すぎない果実味と伸びやかな酸味、透明感のある味わい、と紹介されている。",
+      "funFact": "TOLLOY は、メッツァコロナと Cantina di Salorno（Kellerei Salurn）の協力による南チロルのワインのライン。18世紀初めにサロルノで評判だった宿屋の主人 Johann Tolloy にちなんで名付けられた（Gruppo Mezzacorona 公式）。ラベルの肖像画はこの人物を描いたものと考えられるが、公式にその説明は確認していない。輸入元テックシートによれば、ぶどうは南チロル、サロルノ村の Pochi の中腹の畑で栽培されたもの。",
+      "note": "日本酒ではなくイタリアワイン。正面ラベルは TOLLOY / PINOT NOIR / ESTATE BOTTLED / VIGNETI DELLE DOLOMITI / INDICAZIONE GEOGRAFICA TIPICA / 2025、KELLEREI SALURN。裏面写真はぶれていて読めないため、度数や内容量は瓶では確認できていない。アルコール度数は、IGT の一般的なテックシートでは13%、2018年ヴィンテージのテックシートでは12.5%と、資料によって異なる。2025年の値は確認できないため不明とした。内容量は国内・海外の小売が750mlとしているが、この瓶では未確認。公式サイトの Tolloy Pinot Nero は Alto Adige DOC 表記で、この瓶の Vigneti delle Dolomiti IGT とは格付け表記が異なる。国内では「トロイ ピノ・ノワール」「トロイ ピノノワール」の表記で販売されている。",
+      "links": [
+        {
+          "label": "Gruppo Mezzacorona 公式（Tolloy）",
+          "href": "https://www.gruppomezzacorona.it/en-gb/brands/group-brands/tolloy/"
+        },
+        {
+          "label": "Prestige Wine Imports テックシート（Pinot Noir Vigneti delle Dolomiti IGT）",
+          "href": "https://prestigewineny.wpenginepowered.com/wp-content/uploads/2019/05/Tolloy-Pinot-Noir-Tech-Sheet.pdf"
+        }
+      ],
+      "drunkOn": "2026/12/18",
+      "drunkOnSort": "2026-12-18",
+      "venueId": "shouchan-ikebukuro",
+      "rating": null,
+      "comment": "",
+      "reading": "とろい トロイ tolloy ぴののわーる ピノノワール ピノ・ノワール pinot noir pinotnoir ぴのねーろ pinot nero どろみて ドロミテ ヴィニェーティデッレドロミティ vigneti delle dolomiti いたりあ イタリア italy あか 赤ワイン ワイン wine けっれらいさるるん ケッレライサルルン kellerei salurn かんてぃーなでぃさろるの cantina di salorno さろるの salorno めっつぁころな mezzacorona igt",
+      "accent": {
+        "bg": "#2a2118",
+        "ink": "#f1e6d2"
+      }
     }
   ]
 }
