@@ -53,17 +53,17 @@
       "officialUrl": "https://gdax916.gorp.jp/"
     },
     {
-      "id": "shouchan-ikebukuro",
-      "name": "焼き鳥 しょうちゃん",
+      "id": "mame-ikebukuro",
+      "name": "mame",
       "area": "池袋",
-      "reading": "やきとり しょうちゃん しょうちゃん いけぶくろ shouchan shochan ikebukuro",
-      "officialName": "焼き鳥しょうちゃん 池袋店",
-      "address": "〒171-0021 東京都豊島区西池袋1-39-1 ウエストコア 2F",
-      "access": "JR池袋駅 西口 徒歩3分（店舗サイト）",
-      "tel": "03-6914-0129",
-      "hours": "17:00–翌7:00（料理L.O. 翌6:00・ドリンクL.O. 翌6:30）／定休日 不定休（店舗サイト）",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8D%E9%B3%A5%20%E3%81%97%E3%82%87%E3%81%86%E3%81%A1%E3%82%83%E3%82%93%20%E6%B1%A0%E8%A2%8B%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E8%A5%BF%E6%B1%A0%E8%A2%8B1-39-1%20%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B3%E3%82%A2",
-      "officialUrl": "https://akr2519651728.owst.jp/"
+      "reading": "まめ mame びすとろまめ ビストロマメ bistrot mame bistrotmame いけぶくろ ikebukuro",
+      "officialName": "ビストロ マメ（Bistrot mame）",
+      "address": "〒171-0014 東京都豊島区池袋2-4-3 徳永第5ビル 1F",
+      "access": "池袋駅西口 C6出口 徒歩2分（公式・食べログ）",
+      "tel": "03-3981-3002",
+      "hours": "火〜土 18:00–翌3:00（料理L.O. 翌2:00・ドリンクL.O. 翌2:30）／定休日 月・日（食べログ・ホットペッパー）",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%82%B9%E3%83%88%E3%83%AD%20%E3%83%9E%E3%83%A1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%B1%A0%E8%A2%8B2-4-3%20%E5%BE%B3%E6%B0%B8%E7%AC%AC5%E3%83%93%E3%83%AB",
+      "officialUrl": "http://bistrot-mame.com/"
     }
   ],
   "bottles": [
@@ -602,7 +602,7 @@
       ],
       "drunkOn": "2026/12/18",
       "drunkOnSort": "2026-12-18",
-      "venueId": "shouchan-ikebukuro",
+      "venueId": "mame-ikebukuro",
       "rating": null,
       "comment": "",
       "reading": "しゃとーまるす シャトーマルス chateau mars こうしゅう 甲州 koshu koushu おらんじゅぐり オランジュグリ orange gris orangegris ワイン にほんワイン 日本ワイン wine オレンジワイン おれんじわいん orange wine ほんぼうしゅぞう 本坊酒造 hombo まるすほさかわいなりー マルス穂坂ワイナリー mars にらさき やまなし",
@@ -666,7 +666,7 @@
       ],
       "drunkOn": "2026/12/18",
       "drunkOnSort": "2026-12-18",
-      "venueId": "shouchan-ikebukuro",
+      "venueId": "mame-ikebukuro",
       "rating": null,
       "comment": "",
       "reading": "とろい トロイ tolloy ぴののわーる ピノノワール ピノ・ノワール pinot noir pinotnoir ぴのねーろ pinot nero どろみて ドロミテ ヴィニェーティデッレドロミティ vigneti delle dolomiti いたりあ イタリア italy あか 赤ワイン ワイン wine けっれらいさるるん ケッレライサルルン kellerei salurn かんてぃーなでぃさろるの cantina di salorno さろるの salorno めっつぁころな mezzacorona igt",
